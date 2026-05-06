@@ -6,3 +6,5 @@ Generated from [Karl Zylinski Binding Generator](https://github.com/karl-zylinsk
 
 >   Works perfectly on Linux, its an unknown on Windows.
 
+In both `Linux` and `Windows` it assumes LLVM is system wide installed.
+
